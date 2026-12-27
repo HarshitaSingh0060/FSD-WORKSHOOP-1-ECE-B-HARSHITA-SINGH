@@ -1,11 +1,13 @@
 {
-  "name": "exp05-crud-routes",
+  "name": "exp06-express-pages",
   "version": "1.0.0",
   "description": "FSD Workshop-I experiment",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
-  "dependencies": {},
+  "dependencies": {
+    "express": "^4.21.2"
+  },
   "type": "module"
 }
