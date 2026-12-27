@@ -1,14 +1,18 @@
 {
-  "name": "exp11-docker-node-mongo",
+  "name": "sms-frontend",
   "version": "1.0.0",
   "description": "FSD Workshop-I experiment",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
-    "express": "^4.21.2",
-    "mongoose": "^8.9.5"
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest"
   },
   "type": "module"
 }
