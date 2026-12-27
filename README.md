@@ -1,9 +1,7 @@
-# Experiment 7: MongoDB database and collection setup
-**Aim:** Create database `studentDB` and collection `students`, insert a sample document and verify it.
+# Experiment 8: MongoDB CRUD using mongosh
+**Aim:** Insert five student records, find age greater than 20, update using `$set` and delete one student.
 
 ## Run
-1. Start local MongoDB and open `mongosh`, or connect to your Atlas cluster using its provided shell connection string.
-2. Run commands in `commands.txt` one at a time. `setup.mongodb.js` is also supplied as a mongosh script (`mongosh setup.mongodb.js` when connected to the intended server).
-3. Run `show dbs`, `show collections` and `db.students.find()`.
+Connect to MongoDB using `mongosh`, then run `load("crud.mongodb.js")` from the folder containing the script, or paste its commands into mongosh. If you already ran the experiment, clear the test records or use a fresh database to avoid duplicate roll numbers.
 
-MongoDB creates the database when data is first stored. Do not expose Atlas passwords or unrestricted IP access.
+Expected: five inserted documents; `$gt: 20` finds students older than 20; update changes ECE102 age to 22; delete removes ECE104; four records remain.
