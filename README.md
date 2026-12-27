@@ -1,19 +1,19 @@
-# Experiment 9: Express + MongoDB REST API
-**Aim:** Create student CRUD endpoints with Express and Mongoose.
+# Experiment 10: Version Control and GitHub Submission
+**Aim:** Initialize Git, create README and .gitignore, commit the project and push to GitHub.
 
-## Setup and run
+## Commands (run from the root project folder)
 ```bash
-npm install
-cp .env.example .env
-# Edit .env if your MongoDB URI differs
-npm start
+git init
+git branch -M main
+git add .
+git commit -m "Initial FSD Workshop-I experiments"
+git remote add origin https://github.com/YOUR-USERNAME/FSD-Workshop-I-Experiments.git
+git push -u origin main
 ```
-Ensure MongoDB is running. Never commit `.env`.
-
-## Postman tests
-- `POST http://localhost:3000/students` JSON: `{"rollNo":"ECE201","name":"Anaya","age":20,"branch":"ECE"}` (201)
-- `GET http://localhost:3000/students` (200)
-- `PUT http://localhost:3000/students/ID` JSON: `{"age":21}` (200; use `_id` from POST)
-- `DELETE http://localhost:3000/students/ID` (200)
-
-Invalid IDs/data return 400; missing records return 404. Root `/` displays an API status message.
+For each next experiment, run:
+```bash
+git add .
+git commit -m "Experiment XX: short description"
+git push
+```
+Create an empty GitHub repository first. Verify `.env` and `node_modules` are not uploaded. If a credential is exposed, revoke/rotate it; deleting it later does not remove it from Git history.
