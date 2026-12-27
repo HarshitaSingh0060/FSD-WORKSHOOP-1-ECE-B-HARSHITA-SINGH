@@ -1,19 +1,10 @@
-# Experiment 10: Version Control and GitHub Submission
-**Aim:** Initialize Git, create README and .gitignore, commit the project and push to GitHub.
+# Experiment 11: Dockerizing Node.js and MongoDB
+**Aim:** Build a Node.js API image and run it with MongoDB locally in containers.
 
-## Commands (run from the root project folder)
+## Run (Docker Desktop must be running)
 ```bash
-git init
-git branch -M main
-git add .
-git commit -m "Initial FSD Workshop-I experiments"
-git remote add origin https://github.com/YOUR-USERNAME/FSD-Workshop-I-Experiments.git
-git push -u origin main
+docker compose up --build
 ```
-For each next experiment, run:
-```bash
-git add .
-git commit -m "Experiment XX: short description"
-git push
-```
-Create an empty GitHub repository first. Verify `.env` and `node_modules` are not uploaded. If a credential is exposed, revoke/rotate it; deleting it later does not remove it from Git history.
+Open `http://localhost:3000/` and `http://localhost:3000/students`. Check `docker ps` and `docker compose logs -f`. Stop with `Ctrl+C`, then `docker compose down` (data volume remains); use `docker compose down -v` only if you intend to delete the database volume.
+
+The Compose service name `mongo` is the hostname used by the app. Do not put real credentials in the Dockerfile or commit them.
