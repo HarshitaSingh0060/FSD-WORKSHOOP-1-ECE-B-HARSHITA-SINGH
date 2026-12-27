@@ -1,17 +1,15 @@
-# Experiment 4: Basic GraphQL API
-**Aim:** Define a Student schema, query type and resolvers, then expose GraphiQL through Express.
+# Experiment 5: GET, POST, PUT and DELETE routes in Node.js
+**Aim:** Implement in-memory student CRUD with the built-in HTTP module.
 
 ## Run
 ```bash
 npm install
 node server.js
 ```
-Open `http://localhost:4000/graphql` and run:
-```graphql
-query { students { id name age branch } }
-```
-Single record:
-```graphql
-query { student(id: "1") { name branch } }
-```
-Expected results contain Aarav and Diya and only the requested fields. `express-graphql` is used as the manual's compatible example integration.
+Test in Postman (Body → raw → JSON):
+- `GET http://localhost:3000/students`
+- `POST http://localhost:3000/students` body `{"name":"Diya","age":21}`
+- `PUT http://localhost:3000/students/ID_FROM_POST` body `{"name":"Diya Sharma","age":22}`
+- `DELETE http://localhost:3000/students/ID_FROM_POST`
+
+POST returns 201; GET/PUT/DELETE successful responses return 200. Invalid JSON/data returns 400; missing record/route returns 404. Records are in memory and reset when the server stops.
