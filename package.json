@@ -1,5 +1,5 @@
 {
-  "name": "exp02-file-handling",
+  "name": "exp03-http-server",
   "version": "1.0.0",
   "description": "FSD Workshop-I experiment",
   "main": "server.js",

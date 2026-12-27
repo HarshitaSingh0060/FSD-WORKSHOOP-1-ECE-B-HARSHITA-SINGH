@@ -1,9 +1,9 @@
-# Experiment 2: File CRUD using Node.js fs
-**Aim:** Create, read, append/update and delete a text file using asynchronous promise-based fs methods.
+# Experiment 3: Basic HTTP Server
+**Aim:** Create an HTTP server with `http.createServer()`, status 200 and required headers.
 
 ## Run
 ```bash
 npm install
-node file-crud.js
+node server.js
 ```
-The program creates `notes.txt`, displays original content, appends a line, displays updated content and deletes the file. To inspect the file manually, temporarily comment out `await unlink(file)`.
+Open `http://localhost:3000` in a browser or Postman. Expected body: `Hello World`; status: `200 OK`; headers include `Content-Type: text/plain; charset=utf-8` and `X-Workshop: FSD-Workshop-I`. Stop with Ctrl+C.
