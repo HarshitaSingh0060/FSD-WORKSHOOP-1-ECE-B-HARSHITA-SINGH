@@ -1,9 +1,17 @@
-# Experiment 3: Basic HTTP Server
-**Aim:** Create an HTTP server with `http.createServer()`, status 200 and required headers.
+# Experiment 4: Basic GraphQL API
+**Aim:** Define a Student schema, query type and resolvers, then expose GraphiQL through Express.
 
 ## Run
 ```bash
 npm install
 node server.js
 ```
-Open `http://localhost:3000` in a browser or Postman. Expected body: `Hello World`; status: `200 OK`; headers include `Content-Type: text/plain; charset=utf-8` and `X-Workshop: FSD-Workshop-I`. Stop with Ctrl+C.
+Open `http://localhost:4000/graphql` and run:
+```graphql
+query { students { id name age branch } }
+```
+Single record:
+```graphql
+query { student(id: "1") { name branch } }
+```
+Expected results contain Aarav and Diya and only the requested fields. `express-graphql` is used as the manual's compatible example integration.
