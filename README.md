@@ -1,11 +1,9 @@
-# Experiment 1: Node.js Event-Driven Programming and Event Loop
-**Aim:** Create greet/exit custom events, simulate click listeners and observe event-loop callbacks.
+# Experiment 2: File CRUD using Node.js fs
+**Aim:** Create, read, append/update and delete a text file using asynchronous promise-based fs methods.
 
 ## Run
 ```bash
 npm install
-node event-demo.js
+node file-crud.js
 ```
-
-## Expected result
-Greeting and exit messages and both click listeners are printed. Synchronous start/end appear before queued callbacks; `process.nextTick` runs before event-loop callbacks. From the main module, `setTimeout(0)` and `setImmediate()` may appear in either order.
+The program creates `notes.txt`, displays original content, appends a line, displays updated content and deletes the file. To inspect the file manually, temporarily comment out `await unlink(file)`.

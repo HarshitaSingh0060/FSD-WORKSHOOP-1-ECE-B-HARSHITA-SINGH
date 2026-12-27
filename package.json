@@ -1,5 +1,5 @@
 {
-  "name": "exp01-event-loop",
+  "name": "exp02-file-handling",
   "version": "1.0.0",
   "description": "FSD Workshop-I experiment",
   "main": "server.js",
